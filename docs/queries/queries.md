@@ -103,7 +103,7 @@ discarded.
 
 ### Phase 4 - Clustering
 
-The AST ofthe built functions is now walked to further decorate the ValueSpeciciations.  This time they may be wrapped 
+The AST of the built functions is now walked to further decorate the ValueSpecifications.  This time they may be wrapped 
 with a `ClusteredValueSpecification` which identifies whether it is to be satisfied by a `Store` (and if so which one)
 or by the platform.  The capabilities of each functional unit (Store or Platform) is represented by a
 `StoreContract`.

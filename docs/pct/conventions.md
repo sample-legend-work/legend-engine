@@ -30,7 +30,7 @@ pack("meta::pure::functions::date::tests::timeBucket", "\"meta::pure::functions:
 // Example Bad package name: a test package named like so can only be registered in expectedFailures one by one
 meta::pure::functions::date::tests
 ```
-- [ ] Are all your PCT Tests defined in the same *.pure filea s your function signature?
+- [ ] Are all your PCT Tests defined in the same *.pure file as your function signature?
 - [ ] Test organization - tests should be granular such that a failure can be easily isolated. E.g. testing Float inputs should be declared in a separate
 test from one that tests for Integer inputs. That way, the test failure clearly isolates what may be wrong.
 - [ ] Did you account for edge cases? e.g. if testing Number inputs, did you try very large/small numbers?
