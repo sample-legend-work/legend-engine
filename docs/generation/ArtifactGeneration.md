@@ -1,6 +1,6 @@
 ### Artifact Generation 
 
-`Artifact Generations` allow you to generate artifacts per Packagable element. This is 
+`Artifact Generations` allow you to generate artifacts per Packageable element. This is 
 especially useful when you want to run extra analytics on your elements to artifacts and leverage them in other applications.   
 Currently, artifact generations are created by implementing the [Legend Engine](https://github.com/finos/legend-engine) through `ArtifactGenerationExtension` interface.
 These implementations have been wired throughout the rest of the [Legend](https://github.com/finos/legend) framework. This is done by [Legend SDLC](https://github.com/finos/legend-sdlc) running the 
@@ -61,7 +61,7 @@ When packaging the files, the element's name, extension key and artifact file na
 `{elementFilePath}/{extensionKey}}/fileName`. 
 An `elementFilePath`is calculated by using each package as a folder with the last folder being the element name. 
 For example, say we add an ArtifactGenerationExtension with the key 'example' that runs on an element called
-'model::MyElement', which produces file `Generaton.txt`. This file would be packaged into a file with path
+'model::MyElement', which produces file `Generation.txt`. This file would be packaged into a file with path
 `model/MyElement/example/Generation.txt`. 
 
 **IMPORTANT**

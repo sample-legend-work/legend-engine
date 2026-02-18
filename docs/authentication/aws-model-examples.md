@@ -59,7 +59,7 @@ To allow Legend to use these secrets, configure the ``awsCredentials``` to use "
 
 ## AWS STS Assume Role
 
-In some cases, long lives AWS secrets are used to get temporary STS secrets. These are in turn used to fetch secrets from secrets manager. 
+In some cases, long-lived AWS secrets are used to get temporary STS secrets. These are in turn used to fetch secrets from secrets manager. 
 
 To allow Legend to use STS, configure ``awsCredentials`` to use "STSAssumeRole" credentials as follows. The long lived credentials can be injected via one of the supported static injection schemes.
 

@@ -21,7 +21,7 @@ flowchart TD
     SPV[Service Post Validations] --> DQ
 ```
 
-Using this features allows 
+Using these features allows 
 1. Data quality expectations to be specified / documented in a declarative format to help consumers understand 
    the expected behaviour of the data model / services.
 2. Data quality expectations are attached to the model/service, so are versioned / live alongside  and share the same 

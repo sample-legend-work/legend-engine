@@ -60,4 +60,4 @@ The lineage methods are exposed on the Legend Engine service at `pure/v1/analyti
 
 ## Usages / Examples
 
-The Lineage methods are used in the [Search Analtyics](../search/search.md) module 
+The Lineage methods are used in the [Search Analytics](../search/search.md) module   

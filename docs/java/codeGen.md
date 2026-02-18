@@ -125,7 +125,7 @@ The following are defined:
 | double  | javaDouble()      | javaDoubleBoxed()  | j_double(0.0)   |
 
 Also available is `$type->toBoxed()` which will generate the boxed type if `$type` is a primitive.
-Otherwise it retrurns `$type`.
+Otherwise it returns `$type`.
 `$type->toUnboxed()` does the reverse. 
 
 ### j_block
@@ -286,7 +286,7 @@ This is a short-hand definition (longer definition are available for more comple
 `fc1` defines a function code to a one-parameter function.
 The lambda parameters represent a `FuncCoderContext`, which is helpful in some cases, followed by the parameters
 translated into Java (that is a `Code[1]` generated from the parameter).
-Its result ios the implementation of the function.  In this case it takes the parameter (`$nums`), obtains a Stream and 
+Its result is the implementation of the function.  In this case it takes the parameter (`$nums`), obtains a Stream and 
 reduces the Stream using `Long::max` (since in engine Pure Integers are represented as Java longs).
 
 If the type of the code resulting from the function coder is not the type expected from the Pure function it is 
