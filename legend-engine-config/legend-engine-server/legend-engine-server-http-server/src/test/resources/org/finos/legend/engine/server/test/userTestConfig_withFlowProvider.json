@@ -4,10 +4,35 @@
   },
   "logging": {
     "level": "error",
+    "loggers": {
+      "org.finos.legend": "INFO",
+      "org.pac4j": "WARN",
+      "io.dropwizard": "WARN",
+      "org.eclipse.jetty": "WARN",
+      "com.zaxxer.hikari": "WARN"
+    },
     "appenders": [
       {
         "type": "console",
         "logFormat": "%msg\r\n"
+      },
+      {
+        "type": "file",
+        "currentLogFilename": "/var/log/legend-engine/application.log",
+        "archive": true,
+        "archivedLogFilenamePattern": "/var/log/legend-engine/application-%d.log.gz",
+        "archivedFileCount": 7,
+        "logFormat": "%d{ISO8601} %-5level [%thread] %logger{36} - %msg%n"
+      },
+      {
+        "type": "file",
+        "currentLogFilename": "/var/log/legend-engine/application-json.log",
+        "archive": true,
+        "archivedLogFilenamePattern": "/var/log/legend-engine/application-json-%d.log.gz",
+        "archivedFileCount": 7,
+        "encoder": {
+          "type": "json"
+        }
       }
     ]
   },
@@ -51,6 +76,13 @@
     },
     "requestLog": {
       "appenders": [
+        {
+          "type": "file",
+          "currentLogFilename": "/var/log/legend-engine/requests.log",
+          "archive": true,
+          "archivedLogFilenamePattern": "/var/log/legend-engine/requests-%d.log.gz",
+          "archivedFileCount": 7
+        }
       ]
     }
   },
